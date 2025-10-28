@@ -1,0 +1,13 @@
+Protien powder,2049.0,2025-08-31
+Oats,150.0,2025-08-31
+Protein powder (Atom 1kg),2049.0,2025-08-31
+Oats (3kgs),450.0,2025-08-31
+Soya Chunks (1kg),200.0,2025-08-31
+Myfitness Chocolate Peanut butter (2.5kgs),814.0,2025-08-31
+Protein powder (Atom 1kg),2049.0,2025-09-01
+Oats (3kgs),450.0,2025-09-01
+Soya Chunks (1kg) ,200.0,2025-09-01
+Myfitness Chocolate Peanut butter (2.5kgs),834.0,2025-09-01
+Multi-Grain Bread (450gms * 4),70.0,2025-09-01
+Veg-Thali ,70.0,2025-09-01
+Eggs (5),50.0,2025-09-01
